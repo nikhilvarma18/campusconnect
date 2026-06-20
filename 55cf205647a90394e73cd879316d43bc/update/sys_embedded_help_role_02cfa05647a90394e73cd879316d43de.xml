@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_2053327_campus_0.admin" name="x_2053327_campus_0.admin">8ecfa05647a90394e73cd879316d4374</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 06:01:34</sys_created_on>
+        <sys_id>02cfa05647a90394e73cd879316d43de</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>8ecfa05647a90394e73cd879316d4374</sys_name>
+        <sys_package display_value="Campus Connect" source="x_2053327_campus_0">55cf205647a90394e73cd879316d43bc</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Connect">55cf205647a90394e73cd879316d43bc</sys_scope>
+        <sys_update_name>sys_embedded_help_role_02cfa05647a90394e73cd879316d43de</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 06:01:34</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
